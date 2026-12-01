@@ -63,3 +63,9 @@ ch4/foo
 ch4/new_file
 ch4/newer_file
 ch5/tmp
+ch8/#setuid_ex.c#
+.gitignore
+ch8/awkexample
+ch8/pracct
+ch8/printuids
+ch8/tsys
