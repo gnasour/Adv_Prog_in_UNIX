@@ -32,7 +32,7 @@
 #define DIR_MODE (FILE_MODE | S_IXUSR | S_IXGRP | S_IXOTH)
 
 
-typedef void Sigfunct(int);
+typedef void Sigfunc(int);
 
 #define min(a,b) ((a) < (b) ? (a) : (b))
 #define max(a,b) ((a) > (b) ? (a) : (b))
@@ -47,7 +47,7 @@ void set_fl(int, int);
 void pr_exit(int);
 
 void pr_mask(const char *);
-Sigfunct *signal_intr(int, Sigfunct *);
+Sigfunc *signal_intr(int, Sigfunc *);
 
 void daemonize(const char *);
 
