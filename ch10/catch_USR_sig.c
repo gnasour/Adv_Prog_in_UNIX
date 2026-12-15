@@ -9,8 +9,13 @@ main(void)
     err_sys("can't catch SIGUSR1");
   if (signal(SIGUSR2, sig_usr) == SIG_ERR)
     err_sys("can't catch SIGUSR2");
+
+#ifndef EX1 // Remove for loop for exercise 10.1 
   for (;;)
+#endif
     pause();
+
+  exit(0);
 }
 
 static void
